@@ -88,7 +88,7 @@ endmodule
 ```
 
 ## Output
-<img width="643" height="345" alt="image" src="https://github.com/user-attachments/assets/90d90135-5b59-4634-8a94-da393d1ba91c" />
+<img width="831" height="420" alt="image" src="https://github.com/user-attachments/assets/fc19ceab-0f0f-447f-bf53-6a21559cff6c" />
 
 ## Result
 
